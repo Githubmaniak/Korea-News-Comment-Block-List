@@ -1,6 +1,6 @@
 [AdGuard]
 ! Title: Korea News Comment Blocklist
-! Version: 5.7
+! Version: 5.8
 ! Homepage: https://github.com/Githubmaniak/Korea-News-Comment-Block-List
 
 ! Mobile
@@ -10,9 +10,7 @@ joongang.co.kr##.btn_comment
 donga.com##.comment_ui
 donga.com##.btn_reply
 donga.com###contents > header.view_head:nth-child(2) > div.inner > section.head_group > div.view_head_setting:last-child > div.feedback_info_wrap:first-child > a:first-child > dl.re_comment > dt:first-child
-chosun.com###fusion-app > div.article.\|:first-child > div.layout--bg:nth-child(2) > div.layout-main.layout-main-none.\|.grid.grid__container.grid__container-centered > section.grid.grid__col--lg-12.grid__col--md-12.grid__col--sm-12.flex--justify-center:last-child > article.layout__article-col.layout__article-main.\|.grid__col--lg-8-1.grid__col--md-12.grid__col--sm-12:first-child > div.flex-chain-wrapper.sm.\|.box--margin-top-xxl-3.width--100.box--pad-top-xs.box--bg-undefined.box--border.box--border-black.box--border-xs.box--border-horizontal.box--border-horizontal-top.box--hidden-lg.box--hidden-md:nth-child(20)
 bloter.net###comment
-biz.chosun.com###fusion-app > div.article:first-child > div.layout--bg:nth-child(2) > div.layout-main.layout-main-none.\|.grid.grid__container.grid__container-centered > section.grid.grid__col--lg-12.grid__col--md-12.grid__col--sm-12.flex--justify-center:last-child > article.layout__article-col.layout__article-main.\|.grid__col--lg-8.grid__col--md-12.grid__col--sm-12:first-child > div.flex-chain-wrapper.sm.\|.box--margin-none.width--100.box--pad-top-md.box--bg-undefined.box--hidden-lg.box--hidden-md:nth-child(18)
 slownews.kr###comments
 n.news.naver.com###cbox_module
 n.news.naver.com###commentFontGroup > div.media_end_head_info_variety_cmtcount._COMMENT_HIDE:last-child
@@ -237,6 +235,17 @@ ilyoseoul.co.kr###comment
 newstomato.com###ctl01_ContentPlaceHolder1_MobileNewsView_UpdatePanel1
 sdgnews.net###comment
 pttimes.com###reply
+m.ithemove.com###content-reply
+idaegu.com###comment
+koreahiti.com###comment
+gameabout.com###comment
+daejeontoday.com###comment
+gamey.kr###comment
+sports.hankooki.com###comment
+thelec.kr###comment
+bonhd.net###comment
+biz.chosun.com##.flex-chain-wrapper.sm.\|.box--margin-none.width--100.box--pad-top-md.box--bg-undefined.box--hidden-lg.box--hidden-md
+chosun.com##.flex-chain-wrapper.sm.\|.box--margin-top-xxl-3.width--100.box--pad-top-xs.box--bg-undefined.box--border.box--border-black.box--border-xs.box--border-horizontal.box--border-horizontal-top.box--hidden-lg.box--hidden-md
 ||livere.com^
 ||disqus.com^
 ||reply.nocutnews.co.kr^
@@ -293,4 +302,5 @@ newstomato.com##.wh_cmt_header
 newstomato.com##.wh_list_total_together
 globale.co.kr###comment
 financialreview.co.kr###reply
-
+ithemove.com###article-reply
+bonhd.net##.article-veiw-reply.text-left
